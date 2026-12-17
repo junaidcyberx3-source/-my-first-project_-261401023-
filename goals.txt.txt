@@ -1,0 +1,4 @@
+	MY goals :
+Learn C++ Programming.
+Improve my Computer Engineering Skills.
+Learn how to use GitHub.
